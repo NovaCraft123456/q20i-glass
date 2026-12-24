@@ -1,0 +1,32 @@
+# Local Android / Gradle configuration
+local.properties
+.gradle/
+.kotlin/
+.idea/
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Build outputs
+build/
+app/build/
+out/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+release/
+
+# Signing and secrets
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~

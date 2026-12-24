@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Q20i Glass</string>
+    <string name="qs_tile_label">Q20i Control</string>
+    <string name="device_name">Anker Soundcore Q20i</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Not connected</string>
+    <string name="echo_music">Echo Music</string>
+    <string name="echo_music_missing">Echo Music and YouTube Music are not installed.</string>
+    <string name="popup_fallback_title">Q20i Glass Ready</string>
+    <string name="popup_fallback_text">Tap to open Soundcore Q20i controls.</string>
+    <string name="channel_monitor_name">Q20i connection</string>
+    <string name="channel_monitor_description">Keeps the Q20i control link alive while the headphones are connected.</string>
+    <string name="channel_connection_name">Q20i connection alerts</string>
+    <string name="channel_connection_description">Alerts when the Q20i headphones connect.</string>
+    <string name="monitor_notification_title">Q20i Glass linked</string>
+    <string name="monitor_notification_text">Connected to %1$s</string>
+    <string name="connect_notification_title">Anker Soundcore Q20i connected</string>
+    <string name="connect_notification_text">Tap to open Q20i Glass controls.</string>
+    <string name="bluetooth_permission_required">Bluetooth permission is required to talk to the Q20i.</string>
+</resources>
